@@ -4,8 +4,13 @@
     "id": "f1-mosaic",
     "step": 1,
     "hints": 0,
-    "ask": "In your own words: what is given, what must you output, and what does 'complete' rule out? Then: if T can be 10^18 and Python does about 10^7 simple steps per second, is adding layers one at a time fast enough? Estimate how many layers there could be.",
-    "answers": [],
+    "ask": "Your rule gives the size of one layer. Now take T = 8: which layers do you build, how many tiles are left over, and why is the answer 2 and not 3? Then finish this sentence: 'Given ___, output ___.'",
+    "answers": [
+      {
+        "step": 1,
+        "answer": "Said each layer's size is the previous layer's size + 2 (correct rule for layer sizes). Did not yet say what the input and output are, what 'complete' rules out, or whether layer-by-layer is fast enough."
+      }
+    ],
     "started": "2027-01-01"
   },
   "done": {},
