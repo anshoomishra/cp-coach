@@ -19,3 +19,7 @@ Correct trace for T = 8: layer 1 uses 1 (7 left), layer 2 uses 3 (4 left), layer
 ## 1. Restate
 
 Limits: max T is 10^18; layer by layer builds about 10^8 layers in 10 seconds (both correct; not yet decided whether that is fast enough). Small cases T = 0..10: 0,1,1,1,2,2,2,2,2,3,3, all correct.
+
+## 2. Small cases
+
+Small cases: answer becomes 4 at T = 16; first wrote the cost as L1+L2+L3, then fixed it to L1+L2+L3+L4. Minimum tiles for 1..6 layers: 1,4,9,14,25,36 (14 was a slip for 16; the working shown was right, adding the next layer to the previous total). Pattern: k layers need k squared tiles, predicted 100 for 10 layers. Generalize: T = 50 gives 7, but first wrote L >= sqrt(T), then k = sqrt(T); after comparing 36, 49, 64 with 50, chose k*k <= T. Coach put it in the sentence 'largest whole k such that k*k <= T'. Proof: layer 10 has 19 tiles, layer k has 2k-1 (correct). Coach explained the induction idea and gave the base case. Still open: induction step, why the largest k is the answer, step 3 (brute.py and its work count), and whether layer by layer is fast enough for 10^18.

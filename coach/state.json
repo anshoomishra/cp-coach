@@ -2,9 +2,9 @@
   "stage": 0,
   "current": {
     "id": "f1-mosaic",
-    "step": 2,
+    "step": 6,
     "hints": 0,
-    "ask": "At which values of T does the answer go up? And what is the next T, after 10, where it becomes 4? Work out the second part by building layers, not by guessing, and say how you got it.",
+    "ask": "Suppose k layers need exactly k*k tiles. Now add layer k+1. (1) How many tiles does layer k+1 have? Use 2k-1 with k+1 in place of k, and simplify. (2) Add that to k*k. What total do you get, and what total does the rule say it should be for k+1 layers?",
     "answers": [
       {
         "step": 1,
@@ -21,6 +21,10 @@
       {
         "step": 1,
         "answer": "Limits: max T is 10^18; layer by layer builds about 10^8 layers in 10 seconds (both correct; not yet decided whether that is fast enough). Small cases T = 0..10: 0,1,1,1,2,2,2,2,2,3,3, all correct."
+      },
+      {
+        "step": 2,
+        "answer": "Small cases: answer becomes 4 at T = 16; first wrote the cost as L1+L2+L3, then fixed it to L1+L2+L3+L4. Minimum tiles for 1..6 layers: 1,4,9,14,25,36 (14 was a slip for 16; the working shown was right, adding the next layer to the previous total). Pattern: k layers need k squared tiles, predicted 100 for 10 layers. Generalize: T = 50 gives 7, but first wrote L >= sqrt(T), then k = sqrt(T); after comparing 36, 49, 64 with 50, chose k*k <= T. Coach put it in the sentence 'largest whole k such that k*k <= T'. Proof: layer 10 has 19 tiles, layer k has 2k-1 (correct). Coach explained the induction idea and gave the base case. Still open: induction step, why the largest k is the answer, step 3 (brute.py and its work count), and whether layer by layer is fast enough for 10^18."
       }
     ],
     "started": "2027-01-01"
