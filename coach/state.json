@@ -2,13 +2,25 @@
   "stage": 0,
   "current": {
     "id": "f1-mosaic",
-    "step": 1,
+    "step": 2,
     "hints": 0,
-    "ask": "Your rule gives the size of one layer. Now take T = 8: which layers do you build, how many tiles are left over, and why is the answer 2 and not 3? Then finish this sentence: 'Given ___, output ___.'",
+    "ask": "At which values of T does the answer go up? And what is the next T, after 10, where it becomes 4? Work out the second part by building layers, not by guessing, and say how you got it.",
     "answers": [
       {
         "step": 1,
         "answer": "Said each layer's size is the previous layer's size + 2 (correct rule for layer sizes). Did not yet say what the input and output are, what 'complete' rules out, or whether layer-by-layer is fast enough."
+      },
+      {
+        "step": 1,
+        "answer": "For T = 8, answered just '15' with no explanation. 15 is the size of layer 8, so possibly read T as a layer number instead of a tile count (not confirmed). Did not give layers built, leftover, or the 'Given ___, output ___' sentence."
+      },
+      {
+        "step": 1,
+        "answer": "Correct trace for T = 8: layer 1 uses 1 (7 left), layer 2 uses 3 (4 left), layer 3 needs 5 so not enough, answer 2. Understands T is a tile count and partial layers do not count. Needed the question re-explained with a T = 3 example first. Limits not discussed yet."
+      },
+      {
+        "step": 1,
+        "answer": "Limits: max T is 10^18; layer by layer builds about 10^8 layers in 10 seconds (both correct; not yet decided whether that is fast enough). Small cases T = 0..10: 0,1,1,1,2,2,2,2,2,3,3, all correct."
       }
     ],
     "started": "2027-01-01"
