@@ -1,0 +1,434 @@
+{
+  "stages": [
+    {
+      "name": "Foundations: proof, counting, complexity",
+      "problems": [
+        {
+          "id": "f1-mosaic",
+          "title": "Growing Mosaic",
+          "where": "problems/f1-mosaic/statement.md",
+          "topic": "induction"
+        },
+        {
+          "id": "f2-tokens",
+          "title": "The Token Jar",
+          "where": "problems/f2-tokens/statement.md",
+          "topic": "invariants"
+        },
+        {
+          "id": "f3-even-ranges",
+          "title": "Even Ranges",
+          "where": "problems/f3-even-ranges/statement.md",
+          "topic": "counting"
+        },
+        {
+          "id": "f4-savings",
+          "title": "Savings Target",
+          "where": "problems/f4-savings/statement.md",
+          "topic": "monotone boundaries"
+        },
+        {
+          "id": "f5-coins",
+          "title": "Fewest Coins",
+          "where": "problems/f5-coins/statement.md",
+          "topic": "recurrences"
+        },
+        {
+          "id": "f6-rebuild",
+          "title": "Rebuild the Tree",
+          "where": "problems/f6-rebuild/statement.md",
+          "topic": "preconditions"
+        }
+      ]
+    },
+    {
+      "name": "Contest core",
+      "problems": [
+        {
+          "id": "cf-1A",
+          "title": "Theatre Square",
+          "where": "https://codeforces.com/problemset/problem/1/A",
+          "rating": 1000,
+          "topic": "implementation"
+        },
+        {
+          "id": "cf-71A",
+          "title": "Way Too Long Words",
+          "where": "https://codeforces.com/problemset/problem/71/A",
+          "rating": 800,
+          "topic": "implementation"
+        },
+        {
+          "id": "cf-1353B",
+          "title": "Two Arrays And Swaps",
+          "where": "https://codeforces.com/problemset/problem/1353/B",
+          "rating": 800,
+          "topic": "sorting and greedy"
+        },
+        {
+          "id": "cf-160A",
+          "title": "Twins",
+          "where": "https://codeforces.com/problemset/problem/160/A",
+          "rating": 900,
+          "topic": "sorting and greedy"
+        },
+        {
+          "id": "cf-545C",
+          "title": "Woodcutters",
+          "where": "https://codeforces.com/problemset/problem/545/C",
+          "rating": 1500,
+          "topic": "sorting and greedy"
+        },
+        {
+          "id": "cf-1296A",
+          "title": "Array with Odd Sum",
+          "where": "https://codeforces.com/problemset/problem/1296/A",
+          "rating": 800,
+          "topic": "constructive and parity"
+        },
+        {
+          "id": "cf-1343B",
+          "title": "Balanced Array",
+          "where": "https://codeforces.com/problemset/problem/1343/B",
+          "rating": 800,
+          "topic": "constructive and parity"
+        },
+        {
+          "id": "cf-1352B",
+          "title": "Same Parity Summands",
+          "where": "https://codeforces.com/problemset/problem/1352/B",
+          "rating": 1200,
+          "topic": "constructive and parity"
+        },
+        {
+          "id": "cf-816B",
+          "title": "Karen and Coffee",
+          "where": "https://codeforces.com/problemset/problem/816/B",
+          "rating": 1400,
+          "topic": "prefix sums"
+        },
+        {
+          "id": "cf-1398C",
+          "title": "Good Subarrays",
+          "where": "https://codeforces.com/problemset/problem/1398/C",
+          "rating": 1600,
+          "topic": "prefix sums"
+        },
+        {
+          "id": "cf-279B",
+          "title": "Books",
+          "where": "https://codeforces.com/problemset/problem/279/B",
+          "rating": 1400,
+          "topic": "two pointers"
+        },
+        {
+          "id": "cf-702C",
+          "title": "Cellular Network",
+          "where": "https://codeforces.com/problemset/problem/702/C",
+          "rating": 1500,
+          "topic": "two pointers"
+        },
+        {
+          "id": "cf-1201C",
+          "title": "Maximum Median",
+          "where": "https://codeforces.com/problemset/problem/1201/C",
+          "rating": 1400,
+          "topic": "binary search on the answer"
+        },
+        {
+          "id": "cf-371C",
+          "title": "Hamburgers",
+          "where": "https://codeforces.com/problemset/problem/371/C",
+          "rating": 1600,
+          "topic": "binary search on the answer"
+        }
+      ]
+    },
+    {
+      "name": "Maths",
+      "problems": [
+        {
+          "id": "cf-1370A",
+          "title": "Maximum GCD",
+          "where": "https://codeforces.com/problemset/problem/1370/A",
+          "rating": 800,
+          "topic": "gcd and primes"
+        },
+        {
+          "id": "cf-26A",
+          "title": "Almost Prime",
+          "where": "https://codeforces.com/problemset/problem/26/A",
+          "rating": 900,
+          "topic": "gcd and primes"
+        },
+        {
+          "id": "cf-230B",
+          "title": "T-primes",
+          "where": "https://codeforces.com/problemset/problem/230/B",
+          "rating": 1300,
+          "topic": "gcd and primes"
+        },
+        {
+          "id": "cf-1420B",
+          "title": "Rock and Lever",
+          "where": "https://codeforces.com/problemset/problem/1420/B",
+          "rating": 1200,
+          "topic": "bits"
+        },
+        {
+          "id": "cf-1095C",
+          "title": "Powers Of Two",
+          "where": "https://codeforces.com/problemset/problem/1095/C",
+          "rating": 1400,
+          "topic": "bits"
+        },
+        {
+          "id": "cf-1391C",
+          "title": "Cyclic Permutations",
+          "where": "https://codeforces.com/problemset/problem/1391/C",
+          "rating": 1500,
+          "topic": "combinatorics"
+        },
+        {
+          "id": "cf-1475E",
+          "title": "Advertising Agency",
+          "where": "https://codeforces.com/problemset/problem/1475/E",
+          "rating": 1600,
+          "topic": "combinatorics"
+        },
+        {
+          "id": "cf-1382B",
+          "title": "Sequential Nim",
+          "where": "https://codeforces.com/problemset/problem/1382/B",
+          "rating": 1100,
+          "topic": "games"
+        },
+        {
+          "id": "cf-1194D",
+          "title": "1-2-K Game",
+          "where": "https://codeforces.com/problemset/problem/1194/D",
+          "rating": 1700,
+          "topic": "games"
+        }
+      ]
+    },
+    {
+      "name": "Graphs and structures",
+      "problems": [
+        {
+          "id": "cf-580C",
+          "title": "Kefa and Park",
+          "where": "https://codeforces.com/problemset/problem/580/C",
+          "rating": 1500,
+          "topic": "graph traversal"
+        },
+        {
+          "id": "cf-520B",
+          "title": "Two Buttons",
+          "where": "https://codeforces.com/problemset/problem/520/B",
+          "rating": 1400,
+          "topic": "graph traversal"
+        },
+        {
+          "id": "cf-1106D",
+          "title": "Lunar New Year and a Wander",
+          "where": "https://codeforces.com/problemset/problem/1106/D",
+          "rating": 1500,
+          "topic": "heaps"
+        },
+        {
+          "id": "cf-1526C1",
+          "title": "Potions (Easy Version)",
+          "where": "https://codeforces.com/problemset/problem/1526/C1",
+          "rating": 1500,
+          "topic": "heaps"
+        },
+        {
+          "id": "cf-1167C",
+          "title": "News Distribution",
+          "where": "https://codeforces.com/problemset/problem/1167/C",
+          "rating": 1400,
+          "topic": "union-find"
+        },
+        {
+          "id": "cf-277A",
+          "title": "Learning Languages",
+          "where": "https://codeforces.com/problemset/problem/277/A",
+          "rating": 1400,
+          "topic": "union-find"
+        },
+        {
+          "id": "cf-510C",
+          "title": "Fox And Names",
+          "where": "https://codeforces.com/problemset/problem/510/C",
+          "rating": 1600,
+          "topic": "topological sort"
+        },
+        {
+          "id": "cf-20C",
+          "title": "Dijkstra?",
+          "where": "https://codeforces.com/problemset/problem/20/C",
+          "rating": 1900,
+          "topic": "shortest paths and MST"
+        },
+        {
+          "id": "cf-1245D",
+          "title": "Shichikuji and Power Grid",
+          "where": "https://codeforces.com/problemset/problem/1245/D",
+          "rating": 1900,
+          "topic": "shortest paths and MST"
+        },
+        {
+          "id": "cf-547B",
+          "title": "Mike and Feet",
+          "where": "https://codeforces.com/problemset/problem/547/B",
+          "rating": 1900,
+          "topic": "monotonic stack"
+        },
+        {
+          "id": "cf-1324F",
+          "title": "Maximum White Subtree",
+          "where": "https://codeforces.com/problemset/problem/1324/F",
+          "rating": 1800,
+          "topic": "trees"
+        }
+      ]
+    },
+    {
+      "name": "Dynamic programming",
+      "problems": [
+        {
+          "id": "cf-189A",
+          "title": "Cut Ribbon",
+          "where": "https://codeforces.com/problemset/problem/189/A",
+          "rating": 1300,
+          "topic": "1D DP"
+        },
+        {
+          "id": "cf-455A",
+          "title": "Boredom",
+          "where": "https://codeforces.com/problemset/problem/455/A",
+          "rating": 1500,
+          "topic": "1D DP"
+        },
+        {
+          "id": "cf-474D",
+          "title": "Flowers",
+          "where": "https://codeforces.com/problemset/problem/474/D",
+          "rating": 1700,
+          "topic": "1D DP"
+        },
+        {
+          "id": "cf-977F",
+          "title": "Consecutive Subsequence",
+          "where": "https://codeforces.com/problemset/problem/977/F",
+          "rating": 1700,
+          "topic": "LIS-style DP"
+        },
+        {
+          "id": "cf-1974E",
+          "title": "Money Buys Happiness",
+          "where": "https://codeforces.com/problemset/problem/1974/E",
+          "rating": 1800,
+          "topic": "knapsack"
+        },
+        {
+          "id": "cf-161D",
+          "title": "Distance in Tree",
+          "where": "https://codeforces.com/problemset/problem/161/D",
+          "rating": 1800,
+          "topic": "tree DP"
+        },
+        {
+          "id": "cf-580D",
+          "title": "Kefa and Dishes",
+          "where": "https://codeforces.com/problemset/problem/580/D",
+          "rating": 1800,
+          "topic": "bitmask DP"
+        },
+        {
+          "id": "cf-1036C",
+          "title": "Classy Numbers",
+          "where": "https://codeforces.com/problemset/problem/1036/C",
+          "rating": 1900,
+          "topic": "digit DP"
+        },
+        {
+          "id": "cf-1114D",
+          "title": "Flood Fill",
+          "where": "https://codeforces.com/problemset/problem/1114/D",
+          "rating": 1900,
+          "topic": "interval DP"
+        }
+      ]
+    },
+    {
+      "name": "Advanced",
+      "problems": [
+        {
+          "id": "cf-339D",
+          "title": "Xenia and Bit Operations",
+          "where": "https://codeforces.com/problemset/problem/339/D",
+          "rating": 1700,
+          "topic": "Fenwick and segment trees"
+        },
+        {
+          "id": "cf-459D",
+          "title": "Pashmak and Parmida's problem",
+          "where": "https://codeforces.com/problemset/problem/459/D",
+          "rating": 1800,
+          "topic": "Fenwick and segment trees"
+        },
+        {
+          "id": "cf-1311F",
+          "title": "Moving Points",
+          "where": "https://codeforces.com/problemset/problem/1311/F",
+          "rating": 1900,
+          "topic": "Fenwick and segment trees"
+        },
+        {
+          "id": "cf-1328E",
+          "title": "Tree Queries",
+          "where": "https://codeforces.com/problemset/problem/1328/E",
+          "rating": 1900,
+          "topic": "LCA and tree queries"
+        },
+        {
+          "id": "cf-208E",
+          "title": "Blood Cousins",
+          "where": "https://codeforces.com/problemset/problem/208/E",
+          "rating": 2100,
+          "topic": "LCA and tree queries"
+        },
+        {
+          "id": "cf-126B",
+          "title": "Password",
+          "where": "https://codeforces.com/problemset/problem/126/B",
+          "rating": 1700,
+          "topic": "KMP, Z and hashing"
+        },
+        {
+          "id": "cf-432D",
+          "title": "Prefixes and Suffixes",
+          "where": "https://codeforces.com/problemset/problem/432/D",
+          "rating": 2000,
+          "topic": "KMP, Z and hashing"
+        },
+        {
+          "id": "cf-427C",
+          "title": "Checkposts",
+          "where": "https://codeforces.com/problemset/problem/427/C",
+          "rating": 1700,
+          "topic": "SCC"
+        },
+        {
+          "id": "cf-546E",
+          "title": "Soldier and Traveling",
+          "where": "https://codeforces.com/problemset/problem/546/E",
+          "rating": 2100,
+          "topic": "flows"
+        }
+      ]
+    }
+  ]
+}

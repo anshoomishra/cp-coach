@@ -1,0 +1,15 @@
+{
+  "stage": 0,
+  "current": {
+    "id": "f1-mosaic",
+    "step": 1,
+    "hints": 0,
+    "ask": "In your own words: what is given, what must you output, and what does 'complete' rule out? Then: if T can be 10^18 and Python does about 10^7 simple steps per second, is adding layers one at a time fast enough? Estimate how many layers there could be.",
+    "answers": [],
+    "started": "2027-01-01"
+  },
+  "done": {},
+  "gate": null,
+  "gate_seen": [],
+  "contests": []
+}
